@@ -1,0 +1,166 @@
+{
+	"info": {
+		"_postman_id": "5230b22f-c4cf-4f75-a820-0f1d037f1ab7",
+		"name": "Postman_training",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "33363710"
+	},
+	"item": [
+		{
+			"name": "base_url_get",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "https://restful-api.dev/"
+			},
+			"response": []
+		},
+		{
+			"name": "quest",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Your test name\", function () {\r",
+							"    var jsonData = pm.response.json();\r",
+							"    // pm.expect(jsonData.value).to.eql(100);\r",
+							"    \r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": \"14\",\r\n    \"name\": \"Vasu_14\",\r\n    \"data\": {\r\n      \"Generation\": \"4th\",\r\n      \"Price\": \"519.99\",\r\n      \"Capacity\": \"256 GB\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "https://api.restful-api.dev/objects/7"
+			},
+			"response": []
+		},
+		{
+			"name": "list",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "https://api.restful-api.dev/objects/7"
+			},
+			"response": []
+		},
+		{
+			"name": "list_by_id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.restful-api.dev/objects?id=3&id=5&id=10",
+					"protocol": "https",
+					"host": [
+						"api",
+						"restful-api",
+						"dev"
+					],
+					"path": [
+						"objects"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "3"
+						},
+						{
+							"key": "id",
+							"value": "5"
+						},
+						{
+							"key": "id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "id_7",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"name of the property should equal to apple watch series 8\", function() {\r",
+							"    var jsonData = pm.response.json();\r",
+							"    pm.expect(jsonData.name).to.eql(\"Apple MacBook Pro 16\")\r",
+							"});\r",
+							"\r",
+							"// pm.test(\"name should be Apple MacBook Pro 16\", function () {\r",
+							"//     var jsonData = pm.response.json();\r",
+							"//     pm.expect(jsonData.name).to.eql(\"Vasu\");\r",
+							"// });\r",
+							"// pm.test(\"validate name\", function (){\r",
+							"//     const response =pm.response.json();\r",
+							"//     pm.expect(response.name).to.eql(\"Apple MacBook Pro 16\");\r",
+							"// }\r",
+							"\r",
+							"// )\r",
+							"// var jsonData = pm.response.json();\r",
+							"// pm.expect(jsonData.data.price).to.eql(1849.99);\r",
+							"// //response \r",
+							"// pm.test(\"responsee has content-type  headers\", function (){\r",
+							"//     const present = pm.response.headers.get(\"Content-Type\");\r",
+							"//     console.log(present)\r",
+							"// } )\r",
+							"\r",
+							"// pm.test(\"cookies checking\", function (){\r",
+							"//     pm.expect(pm.cookies.count)\r",
+							"//     console.log(present)\r",
+							"// } )\r",
+							"\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "https://api.restful-api.dev/objects/7"
+			},
+			"response": []
+		}
+	]
+}
